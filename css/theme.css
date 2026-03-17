@@ -1,0 +1,108 @@
+body.light-mode {
+    --primary-color: #f4f6f9;
+    --sidebar-bg: #ffffff;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --green-color: #059669;
+    --border-color: #e2e8f0;
+    --surface-1: #ffffff;
+    --surface-2: #f1f5f9;
+}
+
+body.light-mode {
+    background-color: var(--primary-color);
+    color: var(--text-primary);
+}
+
+body.light-mode a {
+    color: var(--text-primary);
+}
+
+body.light-mode .navbar,
+body.light-mode .sidebar {
+    background: var(--sidebar-bg);
+    border-bottom: 1px solid var(--border-color);
+}
+
+body.light-mode .sidebar-menu li:hover,
+body.light-mode a.active li {
+    background: var(--surface-2);
+}
+
+body.light-mode .card,
+body.light-mode .comp-card,
+body.light-mode .stat-card,
+body.light-mode .chart-card,
+body.light-mode .adjustment-section,
+body.light-mode .table-container,
+body.light-mode .employee-directory,
+body.light-mode .pagination-container,
+body.light-mode .payroll-container,
+body.light-mode .summary-card,
+body.light-mode .report-card,
+body.light-mode .insight-card,
+body.light-mode .account-card,
+body.light-mode .hmo-module {
+    background: var(--surface-1);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+    box-shadow: none;
+}
+
+body.light-mode .comp-card,
+body.light-mode .stat-card {
+    border-left-color: var(--green-color);
+}
+
+body.light-mode .table-container,
+body.light-mode .employee-directory,
+body.light-mode .pagination-container {
+    border: 1px solid var(--border-color);
+}
+
+body.light-mode .benefits-table tr:hover {
+    background: rgba(15, 23, 42, 0.04);
+}
+
+body.light-mode .adjustment-form input,
+body.light-mode .adjustment-form select,
+body.light-mode .adjustment-form textarea,
+body.light-mode .input-group input,
+body.light-mode .search-box input {
+    background: var(--surface-2);
+    color: var(--text-primary);
+    border-color: var(--border-color);
+}
+
+body.light-mode .input-group input:focus {
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.15);
+}
+
+body.light-mode .chart-legend,
+body.light-mode .attendance-highlights {
+    color: var(--text-secondary);
+}
+
+body.light-mode .avatar-preview {
+    background: var(--surface-2);
+    border-color: var(--border-color);
+}
+
+body.light-mode .pg-num.active {
+    color: #ffffff;
+}
+
+body.light-mode .btn-secondary {
+    background: var(--surface-2);
+    color: var(--text-secondary);
+}
+
+body.light-mode .btn-secondary:hover {
+    background: #e8eef5;
+}
+
+body.light-mode .btn-primary:hover,
+body.light-mode .btn-download:hover {
+    color: #ffffff;
+}
